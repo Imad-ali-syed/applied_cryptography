@@ -1,0 +1,12 @@
+# Python / virtual env
+venv/
+__pycache__/
+*.pyc
+
+# Generated crypto artifacts
+keys/player_*_secret.json
+keys/_debug_poly_coeffs.json
+ciphertext.json
+share_*.json
+decrypted.txt
+message.txt
